@@ -1,0 +1,45 @@
+cyprolib/
+│
+├── api/                  <-- [NEW] REST API Module (FastAPI)
+│   ├── __init__.py
+│   ├── server.py         # Entry point for the API server
+│   └── routes.py         # Defines endpoints like POST /scan
+│
+├── core/                 <-- Infrastructure & Config
+│   ├── __init__.py
+│   ├── alert.py          # [NEW] Handles Discord, Email, & AbuseIPDB
+│   ├── config.py         # [NEW] Loads variables from .env safely
+│   ├── db.py             # Database connection logic
+│   └── session.py        # Session management
+│
+├── ids/                  <-- Blue Team Defense
+│   ├── __init__.py
+│   ├── sniffer.py        # Existing Intrusion Detection
+│   └── honeypot.py       # [NEW] Fake services to trap hackers
+│
+├── net/                  <-- Red Team Network
+│   ├── __init__.py
+│   ├── scanner.py        # Port Scanner logic
+│   ├── raw.py            # Scapy packet crafting
+│   └── utils.py          # IP validation helpers
+│
+├── vuln/                 <-- Web Vulnerability
+│   ├── __init__.py
+│   ├── headers.py        # Passive header analysis
+│   └── web.py            # Active fuzzing (XSS/SQLi)
+│
+├── ai/                   <-- Intelligence
+│   ├── __init__.py
+│   └── agent.py          # AI Logic (Ollama integration)
+│
+├── report/               <-- Output
+│   ├── __init__.py
+│   └── generator.py      # Report generation (Markdown/JSON)
+│
+├── cli/                  <-- Command Line Interface
+│   ├── __init__.py
+│   └── main.py           # The 'cypro' command entry point
+│
+├── __init__.py           # Exposes main classes for programmers
+├── .env                  # [NEW] API Keys (Discord, AbuseIPDB, etc.)
+└── pyproject.toml        # Package configuration

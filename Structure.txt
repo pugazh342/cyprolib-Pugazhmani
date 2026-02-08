@@ -1,0 +1,28 @@
+cyprolib/
+├── cyprolib/               # MAIN PACKAGE
+│   ├── __init__.py         # Exposes the 'init_project()' function
+│   ├── core/               # THE BRAIN
+│   │   ├── __init__.py
+│   │   ├── session.py      # Manages the Project/Workspace
+│   │   └── db.py           # SQLite "Cyber-Lake" Manager (The Memory)
+│   ├── net/                # THE HANDS (Pure Python Network Stack)
+│   │   ├── __init__.py
+│   │   ├── scanner.py      # Async TCP/UDP Scanner (Socket-based)
+│   │   ├── raw.py          # Raw Packet Injection (Scapy-lite)
+│   │   └── utils.py        # IP/Subnet calculators
+│   ├── vuln/               # THE EYES (Vulnerability Engine)
+│   │   ├── __init__.py
+│   │   ├── web.py          # OWASP Top 10 Checks
+│   │   └── headers.py      # Passive Security Header Analysis
+│   ├── ai/                 # THE MENTOR (Agentic AI)
+│   │   ├── __init__.py
+│   │   └── agent.py        # Connects to Ollama/OpenAI for logic
+│   ├── report/             # THE VOICE
+│   │   ├── __init__.py
+│   │   └── generator.py    # Queries DB -> Generates Markdown/JSON
+│   └── cli/                # THE INTERFACE
+│       ├── __init__.py
+│       └── main.py         # Entry point for 'cypro' command
+├── tests/                  # Unit Tests
+├── pyproject.toml          # Build Configuration
+└── README.md               # Documentation

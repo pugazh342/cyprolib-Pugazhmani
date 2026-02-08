@@ -1,0 +1,13 @@
+# Ignore Secrets
+.env
+
+# Ignore Build Artifacts
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Ignore IDE settings
+.vscode/
+.idea/
